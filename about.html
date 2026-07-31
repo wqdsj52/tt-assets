@@ -1,0 +1,116 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TT - 开发者介绍</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #0a0a0f;
+      font-family: -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+      color: #e0e0e0;
+      padding: 40px 20px;
+    }
+    .card {
+      max-width: 680px;
+      width: 100%;
+      background: linear-gradient(135deg, rgba(0,212,255,0.06), rgba(255,62,138,0.06));
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 16px;
+      padding: 48px 40px;
+      backdrop-filter: blur(12px);
+    }
+    .logo { text-align: center; margin-bottom: 32px; }
+    .logo img { height: 64px; }
+    h1 { font-size: 24px; font-weight: 700; color: #fff; text-align: center; margin-bottom: 8px; }
+    .subtitle { text-align: center; color: #888; font-size: 13px; margin-bottom: 36px; }
+    p { font-size: 15px; line-height: 1.9; color: #c8c8c8; margin-bottom: 16px; text-indent: 2em; }
+    .highlight { color: #00D4FF; font-weight: 600; }
+    .notice {
+      margin-top: 32px; padding: 16px 20px;
+      background: rgba(0,212,255,0.05);
+      border-left: 3px solid #00D4FF;
+      border-radius: 0 8px 8px 0;
+      font-size: 14px; line-height: 1.8; color: #aaa;
+    }
+    .notice strong { color: #00D4FF; }
+    .pay-section {
+      margin-top: 40px;
+      padding-top: 32px;
+      border-top: 1px solid rgba(255,255,255,0.06);
+      text-align: center;
+    }
+    .pay-section h2 {
+      font-size: 18px; color: #fff; margin-bottom: 8px;
+    }
+    .pay-section .pay-desc {
+      font-size: 13px; color: #888; margin-bottom: 24px; text-indent: 0;
+    }
+    .pay-codes {
+      display: flex; gap: 32px; justify-content: center; flex-wrap: wrap;
+    }
+    .pay-codes img {
+      width: 220px; border-radius: 12px;
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+    .footer {
+      text-align: center; margin-top: 36px; padding-top: 24px;
+      border-top: 1px solid rgba(255,255,255,0.06);
+      font-size: 13px; color: #666;
+    }
+    .footer span { color: #FF3E8A; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="logo">
+      <img src="logo.png" alt="TT">
+    </div>
+    <h1>开发者介绍</h1>
+    <p class="subtitle">Developer Introduction</p>
+
+    <div class="notice">
+      <strong>📢 开站公告</strong><br>
+      小站新开，还望海涵，大家多多推广，人多之后会不定期给额度。
+    </div>
+
+    <p>
+      大家好，我是一名在校大学生，TT 是我在课余时间搭建的 <span class="highlight">AI 中转站</span>。
+      建站的初衷很简单——自己想用、也想学点实操，顺便把多余的资源分享出来。
+      站点跑在家里的服务器上，从网络配置到服务部署都是亲力亲为，算是把课堂上学的东西落了地。
+    </p>
+
+    <p>
+      目前 TT 支持主流大模型的 <span class="highlight">API 中转调用</span>，兼容 OpenAI 格式，
+      接入方便，大部分常见的客户端和框架都能直接对接。
+      站点会尽量保持稳定运行，但如果遇到问题，也欢迎大家及时反馈，我会尽快处理。
+    </p>
+
+    <p>
+      毕竟是个人小站，和商业平台没法比，但胜在 <span class="highlight">轻量、灵活、响应快</span>。
+      后续会根据大家的需求逐步完善功能和线路。有任何建议或意见，欢迎联系站长 QQ：<span class="highlight">3078501503</span>，
+      也希望大家多帮小站宣传，人多了才能走得更远。
+    </p>
+
+    <div class="pay-section">
+      <h2>赞助支持</h2>
+      <p class="pay-desc">如果觉得本站对你有帮助，可以请站长喝杯咖啡 ☕</p>
+      <div class="pay-codes">
+        <img src="wechat-pay.jpg" alt="微信支付">
+        <img src="alipay.jpg" alt="支付宝">
+      </div>
+    </div>
+
+    <div class="footer">
+      © 2026 TT &nbsp; <span>♥</span> &nbsp; Made with ❤️<br>
+      <a href="terms.html" style="color:#888;text-decoration:none;margin:0 8px;">用户协议</a> ·
+      <a href="privacy.html" style="color:#888;text-decoration:none;margin:0 8px;">隐私政策</a>
+    </div>
+  </div>
+</body>
+</html>
